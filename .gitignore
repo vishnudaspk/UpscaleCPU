@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+cpuup/
+
+# IDEs / Editors
+.vscode/
+.idea/
+
+# Misc
+*.log
